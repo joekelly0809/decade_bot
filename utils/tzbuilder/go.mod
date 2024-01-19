@@ -3,7 +3,6 @@ module tzbuilder
 go 1.21.6
 
 require (
-	github.com/davecgh/go-spew v1.1.1
 	github.com/ugjka/newyearsbot v0.0.0-20240118090934-3e1275203e09
 	gopkg.in/ugjka/go-tz.v2 v2.0.15
 )
